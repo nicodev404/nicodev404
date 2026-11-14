@@ -20,11 +20,11 @@
   <a href = "https://www.linkedin.com/in/nicodev404" target="_blank"> <img width = '32px' align= 'center' src="https://raw.githubusercontent.com/rahulbanerjee26/githubAboutMeGenerator/main/icons/linked-in-alt.svg"/></a> 
 </span>
 
-<h4> GitHub Stats </h4>
- <p align="center">
+<h4>GitHub Stats</h4>
+
+<p align="center">
   <a href="https://github.com/nicodev404">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nicodev404&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nicodev404&layout=compact&langs_count=8&theme=algolia"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=nicodev404&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nicodev404&layout=compact&langs_count=8&theme=algolia"/>
   </a>
 </p>
-
