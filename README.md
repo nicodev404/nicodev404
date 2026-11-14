@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/nicodev404">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=nicodev404&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&icon_color=512BD4&border_color=512BD4"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=nicodev404&show_icons=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&icon_color=512BD4&border_color=512BD4&rank_icon=github"/>
     <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nicodev404&layout=compact&langs_count=8&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF&border_color=512BD4"/>
   </a>
 </p>
