@@ -1,7 +1,9 @@
  <h1 align="center">Hi, I'm nicoDev</h1>
 
 <p align="center">
-  <img src="assets/backend-subtitle.svg" alt="Backend Developer | C# & .NET" width="420" />
+  <img src="https://raw.githubusercontent.com/nicodev404/nicodev404/main/assets/backend-subtitle.svg"
+     alt="Backend Developer | C# & .NET"
+     width="420"/>
 </p>
 
 <p align="center">
